@@ -1,0 +1,14 @@
+C:\Users\ranat\cscorner\nameCSharp\bin\Debug\net10.0\nameCSharp.exe
+C:\Users\ranat\cscorner\nameCSharp\bin\Debug\net10.0\nameCSharp.deps.json
+C:\Users\ranat\cscorner\nameCSharp\bin\Debug\net10.0\nameCSharp.runtimeconfig.json
+C:\Users\ranat\cscorner\nameCSharp\bin\Debug\net10.0\nameCSharp.dll
+C:\Users\ranat\cscorner\nameCSharp\bin\Debug\net10.0\nameCSharp.pdb
+C:\Users\ranat\cscorner\nameCSharp\obj\Debug\net10.0\nameCSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ranat\cscorner\nameCSharp\obj\Debug\net10.0\nameCSharp.AssemblyInfoInputs.cache
+C:\Users\ranat\cscorner\nameCSharp\obj\Debug\net10.0\nameCSharp.AssemblyInfo.cs
+C:\Users\ranat\cscorner\nameCSharp\obj\Debug\net10.0\nameCSharp.csproj.CoreCompileInputs.cache
+C:\Users\ranat\cscorner\nameCSharp\obj\Debug\net10.0\nameCSharp.dll
+C:\Users\ranat\cscorner\nameCSharp\obj\Debug\net10.0\refint\nameCSharp.dll
+C:\Users\ranat\cscorner\nameCSharp\obj\Debug\net10.0\nameCSharp.pdb
+C:\Users\ranat\cscorner\nameCSharp\obj\Debug\net10.0\nameCSharp.genruntimeconfig.cache
+C:\Users\ranat\cscorner\nameCSharp\obj\Debug\net10.0\ref\nameCSharp.dll
